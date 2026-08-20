@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "feature/vaccination-verification",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "feature/vaccination-verification": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "feature/vaccination-verification",
+    "origin"
+  ]
+}
